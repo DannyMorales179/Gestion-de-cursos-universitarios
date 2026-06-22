@@ -26,3 +26,18 @@ El código fuente está modularizado en los siguientes paquetes principales:
 3. El proyecto no requiere dependencias externas ni conexión a bases de datos (persistencia en memoria durante la ejecución).
 4. Localizar la clase principal `Sistema_Cursos_Universitarios.java` ubicada en el paquete raíz y ejecutar su método `main`.
 5. El sistema cargará automáticamente datos de prueba iniciales para facilitar la navegación y evaluación. Utilice las credenciales predefinidas o registre nuevos usuarios desde el panel del administrador.
+
+
+
+classDiagram
+    class Cliente {
+        +String nombre
+        +String email
+        +registrar()
+    }
+    class Pedido {
+        +int id
+        +Date fecha
+        +calcularTotal()
+    }
+    Cliente "1" --> "*" Pedido : hace
